@@ -1,0 +1,9 @@
+# Raw downloads are large - re-create them with notebooks/01_extract.ipynb
+data/raw/*
+!data/raw/.gitkeep
+# Database is rebuilt by notebooks/03_load_database.ipynb
+*.db
+.env
+.venv/
+.ipynb_checkpoints/
+__pycache__/
