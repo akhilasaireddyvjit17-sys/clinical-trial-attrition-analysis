@@ -7,3 +7,4 @@ data/raw/*
 .venv/
 .ipynb_checkpoints/
 __pycache__/
+data/processed/sites.csv
