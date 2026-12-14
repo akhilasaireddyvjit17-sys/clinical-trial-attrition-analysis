@@ -1,0 +1,46 @@
+phase_std,therapeutic_area,stopped_trials,avg_days_to_termination,avg_months_to_termination
+PHASE2,Dental & Oral Health,14,531.3,17.5
+PHASE2,Infectious Disease,472,608.8,20.0
+PHASE2,Dermatology,127,629.7,20.7
+PHASE2,Respiratory,155,743.3,24.4
+PHASE2,Ophthalmology,66,784.7,25.8
+PHASE2,Healthy Volunteers,14,827.6,27.2
+PHASE2,Psychiatry,250,837.5,27.5
+PHASE2,Nephrology & Urology,118,864.1,28.4
+PHASE2,Endocrine & Metabolic,184,869.8,28.6
+PHASE2,Musculoskeletal & Pain,130,873.7,28.7
+PHASE2,Gastroenterology & Hepatology,210,888.8,29.2
+PHASE2,Women's Health & Reproductive,43,900.0,29.6
+PHASE2,Cardiovascular,308,931.5,30.6
+PHASE2,Immunology & Rheumatology,184,962.3,31.6
+PHASE2,Neurology,323,984.3,32.3
+PHASE2,Hematology,108,1007.6,33.1
+PHASE2,Oncology,2423,1141.2,37.5
+PHASE2_3,Infectious Disease,102,724.5,23.8
+PHASE2_3,Nephrology & Urology,13,838.0,27.5
+PHASE2_3,Dermatology,17,867.2,28.5
+PHASE2_3,Musculoskeletal & Pain,19,924.8,30.4
+PHASE2_3,Endocrine & Metabolic,17,956.6,31.4
+PHASE2_3,Women's Health & Reproductive,14,973.8,32.0
+PHASE2_3,Neurology,47,1018.0,33.4
+PHASE2_3,Gastroenterology & Hepatology,33,1044.6,34.3
+PHASE2_3,Psychiatry,40,1069.1,35.1
+PHASE2_3,Cardiovascular,53,1080.1,35.5
+PHASE2_3,Respiratory,12,1117.3,36.7
+PHASE2_3,Immunology & Rheumatology,10,1133.8,37.2
+PHASE2_3,Oncology,83,1272.1,41.8
+PHASE3,Infectious Disease,270,687.7,22.6
+PHASE3,Psychiatry,168,769.7,25.3
+PHASE3,Immunology & Rheumatology,66,882.6,29.0
+PHASE3,Dermatology,50,887.8,29.2
+PHASE3,Endocrine & Metabolic,142,893.9,29.4
+PHASE3,Ophthalmology,57,898.2,29.5
+PHASE3,Respiratory,98,920.2,30.2
+PHASE3,Musculoskeletal & Pain,120,923.0,30.3
+PHASE3,Nephrology & Urology,88,940.5,30.9
+PHASE3,Women's Health & Reproductive,55,983.9,32.3
+PHASE3,Cardiovascular,255,1035.6,34.0
+PHASE3,Neurology,219,1071.9,35.2
+PHASE3,Hematology,76,1085.5,35.7
+PHASE3,Gastroenterology & Hepatology,104,1138.0,37.4
+PHASE3,Oncology,490,1331.9,43.8
