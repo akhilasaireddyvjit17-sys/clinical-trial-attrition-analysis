@@ -1,0 +1,11 @@
+therapeutic_area,trials_with_results,avg_dropout_rate,dropout_rank
+Oncology,6585,0.4328,1
+Neurology,1606,0.2929,2
+Immunology & Rheumatology,814,0.2893,3
+Gastroenterology & Hepatology,846,0.2881,4
+Hematology,596,0.2756,5
+Psychiatry,1548,0.2518,6
+Nephrology & Urology,579,0.2503,7
+Dermatology,1160,0.2491,8
+Women's Health & Reproductive,324,0.2208,9
+Respiratory,1135,0.1955,10
